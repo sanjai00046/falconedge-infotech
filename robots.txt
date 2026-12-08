@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://falconedgeinfotech.github.io/falconedge-infotech/sitemap.xml
